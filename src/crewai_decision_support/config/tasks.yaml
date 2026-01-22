@@ -1,0 +1,45 @@
+tasks:
+  market_analysis_task:
+    description: >
+      Analyze current market trends, competitor offerings, and market demand
+      related to the proposed product feature: {topic}.
+    expected_output: >
+      A summary of market opportunity, competitor landscape, and demand level
+      for {topic}.
+    agent: market_research_agent
+
+  feedback_analysis_task:
+    description: >
+      Analyze customer feedback to determine interest, pain points,
+      and feature expectations related to {topic}.
+    expected_output: >
+      Key customer sentiments, recurring issues, and feature demand indicators
+      for {topic}.
+    agent: customer_feedback_agent
+
+  financial_evaluation_task:
+    description: >
+      Estimate development cost, operational cost, expected ROI,
+      and break-even timeline for implementing {topic}.
+    expected_output: >
+      Financial feasibility report with ROI estimation for {topic}.
+    agent: financial_analysis_agent
+
+  risk_analysis_task:
+    description: >
+      Identify potential risks including technical complexity,
+      operational challenges, and market adoption risks
+      associated with {topic}.
+    expected_output: >
+      List of risks with severity levels and mitigation suggestions
+      for {topic}.
+    agent: risk_assessment_agent
+
+  final_decision_task:
+    description: >
+      Review all analysis reports and provide a final business decision
+      on whether to proceed with {topic}.
+    expected_output: >
+      A final recommendation (Proceed / Do Not Proceed) with justification
+      regarding {topic}.
+    agent: decision_agent
